@@ -1,0 +1,20 @@
+# --- Build Artifacts (編譯產出物) ---
+*.o
+*.elf
+*.img
+*.bin
+*.map
+*.dis
+
+# --- Python (Python 腳本執行產生的快取) ---
+__pycache__/
+*.pyc
+
+# --- OS Specific (作業系統產生的垃圾檔) ---
+.DS_Store
+Thumbs.db
+
+# --- Archive Files (壓縮檔案) ---
+*.cpio
+
+*.txt
